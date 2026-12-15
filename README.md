@@ -4,13 +4,19 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-Versão atual: **Preview .207** (`0.37.0-coop.preview.207`), launcher **0.2.207**.
+A **Preview .209** (`0.37.0-coop.preview.209`) inclui o launcher **0.2.209**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.207/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.207/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.207)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.209/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.209/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.209)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
+
+## Druida em cooperativo · Preview .209
+
+Com o jogo e o servidor fechados, abram o launcher habitual e escolham **Procurar atualizações**. Antes de criarem a sessão, confirmem que o anfitrião e os convidados têm o mod **0.37.0-coop.preview.209** e o launcher **0.2.209**. O cooperativo continua em testes. Recomendamos um mundo e perfis de teste.
+
+O Druida tem um novo manto e um novo cajado. O Espinho sai da gema do cajado e só mostra o impacto quando acerta. A atualização também corrige a mira, o combo, o controlo e a cura em solo e no cooperativo. O Lobo e o Urso mantêm o aspeto.
 
 ## Limpeza da cache do .NET · Preview .207
 
@@ -20,8 +26,6 @@ as extrações antigas do .NET que reconhece como suas, incluindo as dos
 atualizadores antigos. Mantém a versão anterior e ignora ficheiros em uso
 ou alterados nos últimos dez minutos. A limpeza não mexe nos perfis nem
 nos mundos.
-
-Antes de jogarem em cooperativo, confirmem que todos têm a **Preview .207**.
 
 ## Limpeza do atualizador · Preview .206
 
