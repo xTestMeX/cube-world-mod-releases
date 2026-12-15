@@ -4,13 +4,22 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-Versão atual: **Preview .205** (`0.37.0-coop.preview.205`), launcher **0.2.205**.
+Versão atual: **Preview .206** (`0.37.0-coop.preview.206`), launcher **0.2.206**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.205)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.206/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.206/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.206)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
+
+## Limpeza do atualizador · Preview .206
+
+O launcher reutiliza o executável verificado em cada atualização. Ao arrancar,
+remove as cópias antigas do atualizador que estejam inativas e cuja última
+alteração tenha ocorrido há pelo menos dez minutos. Se ainda ficar uma cópia da versão
+anterior, volta a abrir o launcher mais tarde para concluir a limpeza.
+
+Antes de jogarem em cooperativo, confirmem que todos têm a **Preview .206**.
 
 ## Viagem pela estátua · Preview .205
 
@@ -377,7 +386,7 @@ Se usas um launcher local anterior a **0.2.11**, descarrega esta AppImage/EXE um
 
 Cada release inclui os fontes correspondentes do mod/launcher, `SHA256SUMS` e avisos/licenças de terceiros. Apenas ficheiros próprios e dependências redistribuíveis são publicados. O jogo original, os mundos, os personagens, convites e chaves privadas de publicação não são distribuídos.
 
-Para continuar o mod noutro ambiente, descarrega o [ZIP de fontes da .205](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/cube-world-0.37.0-coop.preview.205-sources.zip).
+Para continuar o mod noutro ambiente, descarrega o [ZIP de fontes da .206](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.206/cube-world-0.37.0-coop.preview.206-sources.zip).
 Abre a pasta extraída e começa por `CONTINUAR.md`: tem os comandos de compilação
 para solo, cooperativo e ponte nativa, os testes e o mapa do código.
 `AGENTS.md` indica a uma harness onde encontrar esse contexto.
