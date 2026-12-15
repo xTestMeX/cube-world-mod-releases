@@ -4,15 +4,22 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-Versão atual **Coop-stable001** (0.37.0-coop.preview.87), launcher **0.2.86**.
+Versão atual: **Preview .205** (`0.37.0-coop.preview.205`), launcher **0.2.205**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.87/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.87/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.87)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.205)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-## Coop-stable001
+## Viagem pela estátua · Preview .205
+
+Aponta para uma estátua de renascimento próxima e carrega em **R** para viajar
+até à cidade mais próxima por **1 de ouro**, em solo ou em cooperativo.
+O painel tem fundo preto semitransparente e usa o cursor do Alpha.
+Confirma com o rato ou **Enter**; **Esc** cancela.
+
+## Histórico · Coop-stable001 (Preview .87)
 
 Caixas, barris e estantes interativos da Cripta Esquecida e do Esconderijo dos Corvos têm 20% de hipótese de conter um item por ciclo. As sete armas do mod participam no saque de baús, destes recipientes e de inimigos que deixam armas. Os níveis e a raridade do saque continuam associados à fonte.
 
@@ -369,5 +376,10 @@ Se usas um launcher local anterior a **0.2.11**, descarrega esta AppImage/EXE um
 ## Fontes e dependências
 
 Cada release inclui os fontes correspondentes do mod/launcher, `SHA256SUMS` e avisos/licenças de terceiros. Apenas ficheiros próprios e dependências redistribuíveis são publicados. O jogo original, os mundos, os personagens, convites e chaves privadas de publicação não são distribuídos.
+
+Para continuar o mod noutro ambiente, descarrega o [ZIP de fontes da .205](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.205/cube-world-0.37.0-coop.preview.205-sources.zip).
+Abre a pasta extraída e começa por `CONTINUAR.md`: tem os comandos de compilação
+para solo, cooperativo e ponte nativa, os testes e o mapa do código.
+`AGENTS.md` indica a uma harness onde encontrar esse contexto.
 
 Projeto comunitário não oficial, sem afiliação com os criadores de Cube World.
