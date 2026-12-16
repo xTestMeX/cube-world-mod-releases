@@ -4,19 +4,23 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .213** (`0.37.0-coop.preview.213`) inclui o launcher **0.2.213**.
+A **Preview .214** (`0.37.0-coop.preview.214`) inclui o launcher **0.2.214**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.213/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.213/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.213)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.214/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.214/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.214)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-## Druida em cooperativo · Preview .213
+## Druida em cooperativo · Preview .214
 
-Com o jogo e o servidor fechados, abram o launcher habitual e escolham **Procurar atualizações**. Antes de criarem a sessão, confirmem que o anfitrião e os convidados têm o mod **0.37.0-coop.preview.213** e o launcher **0.2.213**. O cooperativo continua em testes. Recomendamos um mundo e perfis de teste.
+Com o jogo e o servidor fechados, abram o launcher habitual e escolham **Procurar atualizações**. Antes de criarem a sessão, confirmem que o anfitrião e os convidados têm o mod **0.37.0-coop.preview.214** e o launcher **0.2.214**. O cooperativo continua em testes. Recomendamos um mundo e perfis de teste.
 
-O Druida recebe o cajado Silvano uma vez na mochila, sem alterar o equipamento. Mantém M1 premido para dirigir o feixe com a mira. O M2 lança uma onda de raízes que atinge cada alvo uma vez. Ambos os ataques funcionam também com arbustos, ginseng e bonecos de treino.
+O Druida recebe o cajado Silvano uma vez na mochila, sem alterar o equipamento. Ao atacar, o Druida abranda. As Garras e a Mordida do Lobo usam os sons de impacto do jogo.
+
+Mantém **M1** premido para dirigir o feixe pelo centro da mira. Um inimigo ao teu lado já não desvia o disparo. O intervalo base passa de 800 para **160 ms**. Cada impacto tem um quinto do dano base anterior.
+
+O M2 lança uma onda de raízes que atinge cada alvo uma vez. Ambos os ataques funcionam também com arbustos, ginseng e bonecos de treino.
 
 Podes trocar diretamente entre Lobo e Urso. Cada forma tem uma recarga independente de 18 segundos desde a ativação. O Urso ataca a cada 0,65 segundos antes dos bónus de velocidade.
 
