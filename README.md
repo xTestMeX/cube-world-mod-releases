@@ -4,22 +4,22 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .215** (`0.37.0-coop.preview.215`) inclui o launcher **0.2.215**.
+A **Preview .216** (`0.37.0-coop.preview.216`) inclui o launcher **0.2.216**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.215/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.215/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.215)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.216/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.216/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.216)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-## Fragmentos de raridade · Preview .215
+## Fragmentos de raridade · Preview .216
 
 **Antes de testar, guardem uma cópia dos perfis e mundos.** A .214 não reconhece os fragmentos. Se voltarem à .214 depois de os usar, recuperem também a cópia anterior dos dados.
 
-Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.215** e o launcher **0.2.215**. O cooperativo continua em testes.
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.216** e o launcher **0.2.216**. O cooperativo continua em testes.
 
 1. Na **Ferreira**, escolhe **Destruir**. Uma arma, peça de armadura, colar ou anel livre na mochila dá um fragmento da mesma raridade e Power. A destruição é permanente e perdes as melhorias e os espíritos.
-2. Na **Torre de Adaptação**, escolhe fragmentos da mesma cor. **Poupar** completa a seleção com os de menor Power e **Máximo** com os de maior Power. Ambos mantêm as unidades que já selecionaste.
+2. Na **Torre de Adaptação**, carrega em **R** junto do NPC. A .216 corrige o fecho da janela de troca ao abrir a mochila. Escolhe fragmentos da mesma cor. Para voltar à função original, clica em **Adaptar**. **Poupar** completa a seleção com os de menor Power e **Máximo** com os de maior Power. Ambos mantêm as unidades que já selecionaste.
 3. Confere o Power final antes de confirmar. O jogo escolhe o valor válido mais próximo da média, com desempate pelo inferior. Por exemplo, dois lendários de Power 49 e 51 dão Power 49.
 
 | Brancos | Verdes | Azuis | Roxos | Lendários |
