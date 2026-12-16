@@ -4,17 +4,33 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .214** (`0.37.0-coop.preview.214`) inclui o launcher **0.2.214**.
+A **Preview .215** (`0.37.0-coop.preview.215`) inclui o launcher **0.2.215**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.214/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.214/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.214)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.215/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.215/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.215)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-## Druida em cooperativo · Preview .214
+## Fragmentos de raridade · Preview .215
 
-Com o jogo e o servidor fechados, abram o launcher habitual e escolham **Procurar atualizações**. Antes de criarem a sessão, confirmem que o anfitrião e os convidados têm o mod **0.37.0-coop.preview.214** e o launcher **0.2.214**. O cooperativo continua em testes. Recomendamos um mundo e perfis de teste.
+**Antes de testar, guardem uma cópia dos perfis e mundos.** A .214 não reconhece os fragmentos. Se voltarem à .214 depois de os usar, recuperem também a cópia anterior dos dados.
+
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.215** e o launcher **0.2.215**. O cooperativo continua em testes.
+
+1. Na **Ferreira**, escolhe **Destruir**. Uma arma, peça de armadura, colar ou anel livre na mochila dá um fragmento da mesma raridade e Power. A destruição é permanente e perdes as melhorias e os espíritos.
+2. Na **Torre de Adaptação**, escolhe fragmentos da mesma cor. **Poupar** completa a seleção com os de menor Power e **Máximo** com os de maior Power. Ambos mantêm as unidades que já selecionaste.
+3. Confere o Power final antes de confirmar. O jogo escolhe o valor válido mais próximo da média, com desempate pelo inferior. Por exemplo, dois lendários de Power 49 e 51 dão Power 49.
+
+| Brancos | Verdes | Azuis | Roxos | Lendários |
+| ---: | ---: | ---: | ---: | ---: |
+| 3 | 6 | 10 | 15 | 2 |
+
+Recebes um item da mesma raridade para a tua classe. Arma, peitoral, luvas, botas, ombreiras, colar e anel têm a mesma probabilidade. Se sair uma arma para uma classe personalizada, é sempre uma das suas armas próprias. O Vampiro tem 50% de hipótese de receber Garras Carmesim e 50% de receber Lâmina Sanguínea.
+
+Para partilhar com um amigo, seleciona a pilha na mochila e clica fora dela para largar uma unidade. Os comerciantes não compram fragmentos.
+
+## Druida em cooperativo · Preview .214
 
 O Druida recebe o cajado Silvano uma vez na mochila, sem alterar o equipamento. Ao atacar, o Druida abranda. As Garras e a Mordida do Lobo usam os sons de impacto do jogo.
 
