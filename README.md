@@ -4,15 +4,23 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .219** (`0.37.0-coop.preview.219`) inclui o launcher **0.2.219**.
+A **Preview .220** (`0.37.0-coop.preview.220`) inclui o launcher **0.2.220**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.219/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.219/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.219)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.220/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.220/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.220)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.219** e o launcher **0.2.219**. O cooperativo continua em testes.
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.220** e o launcher **0.2.220**. O cooperativo continua em testes.
+
+## Geração de estruturas · Preview .220
+
+Explorem **zonas novas**, mesmo em mundos que já têm. A Cripta Esquecida pode ficar por baixo de objetos à superfície quando há cobertura suficiente e a entrada fica livre. O salão de 26 blocos continua a ter prioridade. O Templo dos Magos, o Esconderijo dos Corvos e os três tipos de acampamento passam a verificar mais posições quando as primeiras falham.
+
+O sorteio das zonas mantém as mesmas probabilidades. As estruturas já gravadas mantêm o progresso. Em cooperativo, o anfitrião escolhe o local para todo o grupo.
+
+Se uma estrutura continuar a faltar, o registo local `structure-survey.log` na pasta do jogo (ou do servidor, em cooperativo) ajuda a perceber porque foram rejeitadas as posições.
 
 ## Cripta Esquecida · Preview .219
 
