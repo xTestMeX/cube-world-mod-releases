@@ -4,15 +4,23 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .220** (`0.37.0-coop.preview.220`) inclui o launcher **0.2.220**.
+A **Preview .221** (`0.37.0-coop.preview.221`) inclui o launcher **0.2.221**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.220/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.220/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.220)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.221/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.221/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.221)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.220** e o launcher **0.2.220**. O cooperativo continua em testes.
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.221** e o launcher **0.2.221**. O cooperativo continua em testes.
+
+## Torre de Vigia e geração de estruturas · Preview .221
+
+Em solo e no cooperativo, as estruturas voltam a aceitar terreno natural que podia ser confundido com blocos protegidos. A Cripta Esquecida verifica a entrada, as escadas, o apoio e a cobertura dos dois salões. O sorteio mantém as probabilidades anteriores. A água, o relevo e os obstáculos ainda podem impedir a construção.
+
+- **Torre de Vigia**. Nas zonas novas, procurem a torre com o cristal azul e os estandartes vermelhos. Subam os três lanços de escadas até à varanda para revelar as masmorras próximas no mapa.
+- **Templo dos Magos**. Se não houver espaço seguro para a planta grande, o jogo tenta uma versão com metade das dimensões. Mantém os seis magos e os 24 objetos.
+- **Mundos existentes**. As estruturas já gravadas mantêm o aspeto e o progresso. Guardem uma cópia do mundo antes de explorar se quiserem poder voltar à .220.
 
 ## Geração de estruturas · Preview .220
 
