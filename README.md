@@ -4,15 +4,24 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .221** (`0.37.0-coop.preview.221`) inclui o launcher **0.2.221**.
+A **Preview .224** (`0.37.0-coop.preview.224`) inclui o launcher **0.2.224**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.221/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.221/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.221)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.224/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.224/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.224)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
 
-Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.221** e o launcher **0.2.221**. O cooperativo continua em testes.
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.224** e o launcher **0.2.224**. O cooperativo continua em testes.
+
+## Estruturas, interiores e contador de FPS · Preview .224
+
+Para encontrar os novos modelos, explorem **zonas ainda por descobrir**, mesmo num mundo que já tenham. As estruturas guardadas conservam a planta e o progresso. Antes de explorar, guardem uma cópia do mundo para poderem regressar à .221.
+
+- **Torre de Vigia**. As portas e o mobiliário voltam a carregar também nas torres afetadas da .221. Usem **R** junto de qualquer uma das portas para abrir as duas para dentro. Voltem a usar **R** para fechar. Subam à varanda para revelar as masmorras próximas no mapa.
+- **Interiores**. A Torre, o Esconderijo dos Corvos, as Criptas, os Templos, as Ruínas, os acampamentos e os altares têm novos modelos e iluminação. As caixas, os barris e as estantes combinam com cada local e mantêm as interações e as recompensas.
+- **Expedições**. Explorem o Palácio renovado e os doze ambientes de combate.
+- **Contador de FPS**. Ativem **Opções → Gráficos → Mostrar FPS**. O contador começa desligado e a escolha fica guardada em cada computador.
 
 ## Torre de Vigia e geração de estruturas · Preview .221
 
