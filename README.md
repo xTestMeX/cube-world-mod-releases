@@ -4,19 +4,25 @@ Mod comunitário para **Cube World Alpha de 23/07/2013**, com launcher **Windows
 
 ## Descarregar
 
-A **Preview .217** (`0.37.0-coop.preview.217`) inclui o launcher **0.2.217**.
+A **Preview .218** (`0.37.0-coop.preview.218`) inclui o launcher **0.2.218**.
 
-- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.217/CubeWorldMod-Windows-x64.exe)
-- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.217/CubeWorldMod-Linux-x64.AppImage)
-- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.217)
+- [Windows x64 — launcher EXE](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.218/CubeWorldMod-Windows-x64.exe)
+- [Linux x64 — AppImage](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.218/CubeWorldMod-Linux-x64.AppImage)
+- [Notas, pacotes e ficheiros de verificação](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.218)
 
 Cada pessoa precisa da sua própria instalação compatível do jogo. O download **não inclui Cube.exe, Server.exe, bases de dados originais ou saves**. O launcher verifica os executáveis antes de preparar uma cópia isolada. As DLLs do mod continuam x86, como exige o jogo original.
+
+## Prémios das expedições · Preview .218
+
+Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.218** e o launcher **0.2.218**. O cooperativo continua em testes.
+
+Para jogar em grupo, escolham **Personagem local**. O NPC da cidade continua a servir para iniciar a expedição. Depois de vencerem uma ronda, abram **F6** e escolham **Extrair tudo e regressar**. Cada jogador recebe o seu prémio ao regressar, mesmo que os amigos continuem na arena. O chat local mostra a XP, o cobre e a lista de objetos. Podem rever a última entrega em **F6**.
+
+Se a ligação cair depois de o anfitrião confirmar a extração, voltem ao mesmo mundo com a mesma personagem e o mesmo perfil. O jogo entrega automaticamente os prémios pendentes, sem precisarem de voltar ao NPC. Se faltar espaço, uma pilha tiver 50 unidades ou já tiverem a mesma ração para animais, sigam a indicação no ecrã. O jogo volta a tentar a cada três segundos.
 
 ## Cripta Esquecida · Preview .217
 
 **Guardem uma cópia dos mundos e perfis antes de atualizar.** Se voltarem à .216 depois de gravar uma nova cripta, recuperem também a cópia anterior dos dados.
-
-Com o jogo e o servidor fechados, abram o launcher e escolham **Procurar atualizações**. O anfitrião e os convidados devem ter o mod **0.37.0-coop.preview.217** e o launcher **0.2.217**. O cooperativo continua em testes.
 
 Procurem o pórtico do Rei Sem Nome em **zonas novas**, mesmo num mundo já existente. O salão tem 26 blocos de altura e só aparece onde ficar coberto por terreno firme. As criptas já gravadas mantêm a planta e o progresso.
 
