@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .278** · Mod `0.37.0-coop.preview.278` · Launcher `0.2.278`
+**Preview .279** · Mod `0.37.0-coop.preview.279` · Launcher `0.2.279`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.278/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.278/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.278) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.278/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.278/cube-world-0.37.0-coop.preview.278-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.279) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/cube-world-0.37.0-coop.preview.279-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
@@ -24,7 +24,7 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 **O cooperativo está em testes.** Cada jogador precisa da sua própria cópia compatível. Os pacotes excluem Cube.exe, Server.exe, bases de dados originais e gravações. O launcher é x64 e as DLLs do jogo são x86. O projeto Vulkan é separado.
 
 <!-- guide:start -->
-<!-- guide-sha256 be0f655a81f33b45bfa645624785a90a272fb6bfdd535fba3b1a419ed12f79ea -->
+<!-- guide-sha256 1b4f7c62b4df273b055c378e962d5903569aaa632dd2bc98ffcb1be73fad816a -->
 ## Classes e habilidades
 
 Abre **X** para distribuir pontos. **M1** e **M2** são os botões esquerdo e direito do rato. As teclas **1 a 4** ativam as habilidades aprendidas. Nas classes originais, M1 e M2 dependem da arma.
@@ -52,9 +52,11 @@ Cada golpe recebido acende um cristal do Berserker. Sem golpes, não há explos�
 |---|---|---|---|
 | Arqueiro | Scout | Kick, Retreat, Scout's Swiftness | **Rajada Implacável** — Disparas 7 flechas em 0,625 s. Começas com 55% do ataque. Cada acerto conta para o combo e reforça a próxima flecha até 125%. Se falhares, voltas aos 55%. |
 | Arqueiro | Sniper | Kick, Retreat, Aim | **Disparo do Carrasco** — Puxas o arco durante 2 s. As três flechas somam 500% do ataque mais 5% da vida máxima do alvo (2% contra chefes). O impacto conta uma vez para o combo e atordoa inimigos comuns durante 1,8 s. |
-| Mago | Fire Mage | Mana Shield, Teleport, Fire Explosion | **Eco arcano** — O teu próximo ataque liberta uma explosão arcana à volta do alvo. |
-| Mago | Water Mage | Mana Shield, Teleport, Healing Stream | **Eco arcano** — O teu próximo ataque liberta uma explosão arcana à volta do alvo. |
+| Mago | Fire Mage | Mana Shield, Teleport, Fire Explosion | **Phoenix Reincarnation** — A fénix mergulha 3 vezes. Cada mergulho causa 100% do ataque mágico. Passados 2 s, renasce maior, explode com 150% e procura outro alvo. Ambos os golpes atingem 4 m em redor. Alcance inicial de 36 m. Recarga de 24 s. |
+| Mago | Water Mage | Mana Shield, Teleport, Healing Stream | **Water Bounce** — Após o primeiro impacto, a esfera dá 3 saltos com 0,4 s de intervalo. Prefere novos alvos. O dano num raio de 3 m desce de 100% até 70% do ataque mágico. As poças de 2 m curam 2% da vida máxima por segundo durante 2 s. A cura não acumula. Alcance inicial de 36 m. Recarga de 18 s. |
 | Ladino | Assassin e Ninja | Intercept, Sneak, Camouflage e Shuriken Attack, conforme a especialização | **Passo sombrio** — Avanças pelas sombras e os próximos três acertos causam dano extra. |
+
+Os valores do Mago na tabela são de nível 1. Water Bounce dá **3, 4, 5, 6 e 7 saltos** nos níveis **1, 5, 10, 15 e 20**. Contra um único inimigo a esfera ressalta na vertical. Em Phoenix Reincarnation, cada nível adicional aumenta o dano do mergulho em 5 pontos percentuais e o do renascimento em 7,5.
 
 As passivas originais incluem Berserker Rage, Toughness e Barricade no Guerreiro, Intuition e Hit Series no Arqueiro, Fire Spark e Torrent no Mago e Way of the Shadows, Counter Strike e Elusiveness no Ladino. A árvore comum inclui Pet Master, Riding, Climbing, Hang Gliding, Swimming e Sailing.
 
