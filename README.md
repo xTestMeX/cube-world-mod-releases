@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .279** · Mod `0.37.0-coop.preview.279` · Launcher `0.2.279`
+**Preview .280** · Mod `0.37.0-coop.preview.280` · Launcher `0.2.280`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.279) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.279/cube-world-0.37.0-coop.preview.279-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.280) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/cube-world-0.37.0-coop.preview.280-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
@@ -24,7 +24,7 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 **O cooperativo está em testes.** Cada jogador precisa da sua própria cópia compatível. Os pacotes excluem Cube.exe, Server.exe, bases de dados originais e gravações. O launcher é x64 e as DLLs do jogo são x86. O projeto Vulkan é separado.
 
 <!-- guide:start -->
-<!-- guide-sha256 1b4f7c62b4df273b055c378e962d5903569aaa632dd2bc98ffcb1be73fad816a -->
+<!-- guide-sha256 cc7db7ae47baac8f9dd4a586e1f1dd16e5409a9c1d39404f0a3d855e2caf957a -->
 ## Classes e habilidades
 
 Abre **X** para distribuir pontos. **M1** e **M2** são os botões esquerdo e direito do rato. As teclas **1 a 4** ativam as habilidades aprendidas. Nas classes originais, M1 e M2 dependem da arma.
@@ -169,6 +169,7 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 | Rei do Inverno Eterno | Fortaleza dos Gigantes, neve | Quando se apagarem três braseiros, corre para o que ficou aceso. A cor do gelo muda aos 50% e 25% de vida. |
 | Ymir, Titã Esquecido +3 | Santuário de Ymir, neve | A Deriva Continental quebra até três placas. Se caíres, procura as escadas nas bacias. |
 | Veyr, o Devorador das Nevascas +4 | Olho da Nevasca, neve | A perseguição acelera aos 70%, 35% e 10% de vida. Guarda uma esquiva para o fim de cada sequência. |
+| Vhalgor, o Sol Negro +5 | Caldeira do Sol Negro, bioma de fogo | Usa `/vhalgor` para viajar a solo ou localizar a escada como anfitrião em COOP. Aos 20%, esconde-te atrás de um obelisco. Depois das três ondas, ataca o núcleo durante seis segundos para causar o dobro do dano. |
 
 <details>
 <summary>Ver as habilidades dos bosses</summary>
@@ -178,6 +179,7 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 - **Rei do Inverno Eterno** — Sentença Partida, Lua de Vidro, Rompe-Muralhas, Dobre dos Sinos, Procissão das Brasas, Prisão Glacial, Execução Invernal, Fúria Eterna, Lâminas da Coroa.
 - **Ymir, Titã Esquecido +3** — Falha Gémea, Monólito Glacial, Mil Agulhas, Investida Titânica, Deriva Continental, Mão do Abismo, Marcha dos Cataclismos, Palmas da Extinção, Avalanche, Último Batimento.
 - **Veyr, o Devorador das Nevascas +4** — Investida Fantasma, Serra Glacial, Garras da Extinção, Caçador da Nevasca, Espelhos do Inverno, Caçada Implacável, Espectro Polar, Ricochete de Cristal, Predador do Gelo, Zero Absoluto.
+- **Vhalgor, o Sol Negro +5** — Castigo Divino, Execução Solar, Divisor de Mundos, Apocalipse Vulcânico, Aniquilação Orbital, Cataclismo Infernal, Sol Negro, Extinção, Rutura Continental, Supernova.
 
 </details>
 
@@ -200,7 +202,7 @@ Cada derrota elegível dá um único sorteio. As duas categorias são mutuamente
 |---|---:|---:|---:|
 | Capitão dos Corvos e outros guardiões elegíveis do bioma verde | 3,3% | 2% | 5,3% |
 | Zarakh, Azrakh, Ymir e Rei do Inverno Eterno | 8% | 4,5% | 12,5% |
-| Veyr | 12% | 7,8% | 19,8% |
+| Veyr e Vhalgor | 12% | 7,8% | 19,8% |
 <!-- guide:end -->
 
 ## Expedições
