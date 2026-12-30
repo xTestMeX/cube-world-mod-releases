@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .280** · Mod `0.37.0-coop.preview.280` · Launcher `0.2.280`
+**Preview .281** · Mod `0.37.0-coop.preview.281` · Launcher `0.2.281`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.280) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.280/cube-world-0.37.0-coop.preview.280-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.281) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/cube-world-0.37.0-coop.preview.281-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
@@ -24,7 +24,7 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 **O cooperativo está em testes.** Cada jogador precisa da sua própria cópia compatível. Os pacotes excluem Cube.exe, Server.exe, bases de dados originais e gravações. O launcher é x64 e as DLLs do jogo são x86. O projeto Vulkan é separado.
 
 <!-- guide:start -->
-<!-- guide-sha256 cc7db7ae47baac8f9dd4a586e1f1dd16e5409a9c1d39404f0a3d855e2caf957a -->
+<!-- guide-sha256 88da5d1ce84c5d7f1da853a00b20e98d470dd4bc01c54832586133d347a33a80 -->
 ## Classes e habilidades
 
 Abre **X** para distribuir pontos. **M1** e **M2** são os botões esquerdo e direito do rato. As teclas **1 a 4** ativam as habilidades aprendidas. Nas classes originais, M1 e M2 dependem da arma.
@@ -169,6 +169,7 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 | Rei do Inverno Eterno | Fortaleza dos Gigantes, neve | Quando se apagarem três braseiros, corre para o que ficou aceso. A cor do gelo muda aos 50% e 25% de vida. |
 | Ymir, Titã Esquecido +3 | Santuário de Ymir, neve | A Deriva Continental quebra até três placas. Se caíres, procura as escadas nas bacias. |
 | Veyr, o Devorador das Nevascas +4 | Olho da Nevasca, neve | A perseguição acelera aos 70%, 35% e 10% de vida. Guarda uma esquiva para o fim de cada sequência. |
+| The All Eyes +4 | Observatório de Vidro, bioma de areia | Escreve `/alleyes` para viajar a solo ou localizar a escada como anfitrião em COOP. Vira costas ao Olhar Petrificante. Na Miragem, ataca o olho com a íris em brasa. Salta a última onda do Juízo. |
 | Vhalgor, o Sol Negro +5 | Caldeira do Sol Negro, bioma de fogo | Usa `/vhalgor` para viajar a solo ou localizar a escada como anfitrião em COOP. Aos 20%, esconde-te atrás de um obelisco. Depois das três ondas, ataca o núcleo durante seis segundos para causar o dobro do dano. |
 
 <details>
@@ -179,6 +180,7 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 - **Rei do Inverno Eterno** — Sentença Partida, Lua de Vidro, Rompe-Muralhas, Dobre dos Sinos, Procissão das Brasas, Prisão Glacial, Execução Invernal, Fúria Eterna, Lâminas da Coroa.
 - **Ymir, Titã Esquecido +3** — Falha Gémea, Monólito Glacial, Mil Agulhas, Investida Titânica, Deriva Continental, Mão do Abismo, Marcha dos Cataclismos, Palmas da Extinção, Avalanche, Último Batimento.
 - **Veyr, o Devorador das Nevascas +4** — Investida Fantasma, Serra Glacial, Garras da Extinção, Caçador da Nevasca, Espelhos do Inverno, Caçada Implacável, Espectro Polar, Ricochete de Cristal, Predador do Gelo, Zero Absoluto.
+- **The All Eyes +4** — Raio da Aniquilação, Olhar dos Cem Olhos, Vigilantes Subterrâneos, Vórtice Devorador, Empalamento Subterrâneo, Olhar Petrificante, Tempestade dos Mil Olhos, Enxame Ocular, Erupção de Vidro, Miragem Abissal, Esmagamento Orbital, Juízo dos Mil Olhos.
 - **Vhalgor, o Sol Negro +5** — Castigo Divino, Execução Solar, Divisor de Mundos, Apocalipse Vulcânico, Aniquilação Orbital, Cataclismo Infernal, Sol Negro, Extinção, Rutura Continental, Supernova.
 
 </details>
