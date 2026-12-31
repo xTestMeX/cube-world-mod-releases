@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .283** · Mod `0.37.0-coop.preview.283` · Launcher `0.2.283`
+**Preview .286** · Mod `0.37.0-coop.preview.286` · Launcher `0.2.286`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.283/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.283/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.283) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.283/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.283/cube-world-0.37.0-coop.preview.283-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.286) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/cube-world-0.37.0-coop.preview.286-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
@@ -24,7 +24,7 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 **O cooperativo está em testes.** Cada jogador precisa da sua própria cópia compatível. Os pacotes excluem Cube.exe, Server.exe, bases de dados originais e gravações. O launcher é x64 e as DLLs do jogo são x86. O projeto Vulkan é separado.
 
 <!-- guide:start -->
-<!-- guide-sha256 23eecdd17f7cda78b44fca9c8b1dd81418a2b248e625fc119485816fa9903049 -->
+<!-- guide-sha256 1833c7b77356e902b7da32a806029f13462e478368118d32f374d86f9b04d510 -->
 ## Classes e habilidades
 
 Abre **X** para distribuir pontos. **M1** e **M2** são os botões esquerdo e direito do rato. As teclas **1 a 4** ativam as habilidades aprendidas. Nas classes originais, M1 e M2 dependem da arma.
@@ -184,6 +184,12 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 - **Vhalgor, o Sol Negro +5** — Castigo Divino, Execução Solar, Divisor de Mundos, Apocalipse Vulcânico, Aniquilação Orbital, Cataclismo Infernal, Sol Negro, Extinção, Rutura Continental, Supernova.
 
 </details>
+
+### Missões dos NPCs
+
+Procura um **! dourado** e aproxima-te até 7 m. Prime **J** para ver as ofertas e **Enter** para aceitar. Longe de um NPC, **J** abre as missões em curso. **Tab** alterna entre as duas listas. Usa **T** ou a estrela em cada missão para acompanhar várias ao mesmo tempo. O ecrã mostra as três últimas que marcaste. O mapa **M** reúne os destinos assinalados.
+
+Há **122 tipos de missão** a solo e em COOP clássico. As propostas mudam a cada 30 minutos de tempo ativo. Podes aceitar missões para locais por descobrir. Segue as pistas pela ordem indicada e regressa a um NPC de missões para receber o prémio. Em COOP clássico, usa **Partilhar** para convidar jogadores próximos. Cada um começa o seu percurso e recebe o seu prémio.
 
 ### Masmorras, guardiões e contratos
 
