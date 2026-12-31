@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .281** · Mod `0.37.0-coop.preview.281` · Launcher `0.2.281`
+**Preview .282** · Mod `0.37.0-coop.preview.282` · Launcher `0.2.282`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.282/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.282/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.281) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.281/cube-world-0.37.0-coop.preview.281-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.282) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.282/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.282/cube-world-0.37.0-coop.preview.282-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
