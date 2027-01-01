@@ -5,11 +5,11 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 ## Descarregar
 
 <!-- preview:start -->
-**Preview .286** · Mod `0.37.0-coop.preview.286` · Launcher `0.2.286`
+**Preview .287** · Mod `0.37.0-coop.preview.287` · Launcher `0.2.287`
 
-[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/CubeWorldMod-Linux-x64.AppImage)
+[**Windows x64 (.exe)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.287/CubeWorldMod-Windows-x64.exe) · [**Linux x64 (.AppImage)**](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.287/CubeWorldMod-Linux-x64.AppImage)
 
-[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.286) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.286/cube-world-0.37.0-coop.preview.286-sources.zip)
+[Notas e pacotes](https://github.com/xTestMeX/cube-world-mod-releases/releases/tag/0.37.0-coop.preview.287) · [SHA256SUMS](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.287/SHA256SUMS) · [Código-fonte](https://github.com/xTestMeX/cube-world-mod-releases/releases/download/0.37.0-coop.preview.287/cube-world-0.37.0-coop.preview.287-sources.zip)
 <!-- preview:end -->
 
 [Instalação](#instalação) · [Classes e habilidades](#classes-e-habilidades) · [Arcanist](#arcanist) · [Bosses](#bosses) · [Expedições](#expedições) · [Histórico](#histórico)
@@ -24,7 +24,7 @@ Joga **Cube World Alpha de 23/07/2013** a solo ou em cooperativo com 11 classes,
 **O cooperativo está em testes.** Cada jogador precisa da sua própria cópia compatível. Os pacotes excluem Cube.exe, Server.exe, bases de dados originais e gravações. O launcher é x64 e as DLLs do jogo são x86. O projeto Vulkan é separado.
 
 <!-- guide:start -->
-<!-- guide-sha256 1833c7b77356e902b7da32a806029f13462e478368118d32f374d86f9b04d510 -->
+<!-- guide-sha256 ec33cb53cae2a4c569aea48787efa6aa8f783f71993200135863bc635c72f8b1 -->
 ## Classes e habilidades
 
 Abre **X** para distribuir pontos. **M1** e **M2** são os botões esquerdo e direito do rato. As teclas **1 a 4** ativam as habilidades aprendidas. Nas classes originais, M1 e M2 dependem da arma.
@@ -185,6 +185,14 @@ Explora zonas novas para encontrares as estruturas recentes. As zonas já guarda
 
 </details>
 
+### Floresta Amaldiçoada · nível 30+
+
+Nas terras verdes, procura copas azul-esverdeadas e solo violeta. Usa `/floresta` para localizar o santuário e `/dia` para acertar o relógio nas 08h00. Em COOP clássico, estes comandos ficam a cargo do anfitrião.
+
+Há 75 variantes com nível mínimo de 30. Ao nível 26 infliges 30% do dano habitual, ao nível 27 infliges 50% e ao nível 30 recuperas o dano normal. Procura os reforços +2 no coração da floresta se já estiveres perto do nível 50. O equipamento das variantes e dos baús tem **Power 60**.
+
+No **Santuário de Maera**, separa os três lobisomens das duas bruxas. Contra Maera do Breu +3, sai da área das raízes antes do impacto. Os espinhos causam mais dano se estiveres amaldiçoado. Derrota os seis guardiões para abrir o baú atrás do altar.
+
 ### Missões dos NPCs
 
 Procura um **! dourado** e aproxima-te até 7 m. Prime **J** para ver as ofertas e **Enter** para aceitar. Longe de um NPC, **J** abre as missões em curso. **Tab** alterna entre as duas listas. Usa **T** ou a estrela em cada missão para acompanhar várias ao mesmo tempo. O ecrã mostra as três últimas que marcaste. O mapa **M** reúne os destinos assinalados.
@@ -209,6 +217,7 @@ Cada derrota elegível dá um único sorteio. As duas categorias são mutuamente
 | Encontro | Exploração | Combate ★ | Total |
 |---|---:|---:|---:|
 | Capitão dos Corvos e outros guardiões elegíveis do bioma verde | 3,3% | 2% | 5,3% |
+| Maera do Breu | 10% | 10% | 20% |
 | Zarakh, Azrakh, Ymir e Rei do Inverno Eterno | 8% | 4,5% | 12,5% |
 | Veyr e Vhalgor | 12% | 7,8% | 19,8% |
 <!-- guide:end -->
